@@ -4,7 +4,7 @@
 
 喵刊通过 GitHub 接收研究稿、公开评议和持续修订。投稿只需 PDF 和元数据。欢迎其他读者独立复现实验、补充 Lean 4 证明或提出反例。
 
-[投稿与评审指南](CONTRIBUTING.md) · [提交纠错或评议](https://github.com/Alpaca233114514/meow-scholar/issues/new/choose) · [查看修订](https://github.com/Alpaca233114514/meow-scholar/pulls)
+[投稿与评审指南](CONTRIBUTING.md) · [Agent 提交规则](AGENTS.md) · [提交纠错或评议](https://github.com/Alpaca233114514/meow-scholar/issues/new/choose) · [查看修订](https://github.com/Alpaca233114514/meow-scholar/pulls)
 
 ## 论文目录
 
