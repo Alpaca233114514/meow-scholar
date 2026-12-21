@@ -16,12 +16,12 @@
 | [MS-2026-0001](papers/2026/MS-2026-0001/metadata.json) | [指数策略空间中的最优响应](papers/2026/MS-2026-0001/paper.pdf) | 算法与复杂度 | v1 · 预印本 | — |
 | [MS-2026-0002](papers/2026/MS-2026-0002/metadata.json) | [博弈决策的张量网络与最小计算代价](papers/2026/MS-2026-0002/paper.pdf) | 计算与通信 | v1 · 预印本 | — |
 | [MS-2026-0003](papers/2026/MS-2026-0003/metadata.json) | [从博弈规则到近最优决策张量网络](papers/2026/MS-2026-0003/paper.pdf) | 网络构造与近似 | v1 · 预印本 | — |
-| [MS-2026-0004](papers/2026/MS-2026-0004/metadata.json) | [四方张量的精确提取](papers/2026/MS-2026-0004/paper.pdf) | 算术张量几何 | v1 · 预印本 | — |
+| [MS-2026-0004](papers/2026/MS-2026-0004/metadata.json) | [四方张量的精确提取](papers/2026/MS-2026-0004/paper.pdf) | 算术张量几何 | v1 · 预印本 | [🤖 机器评审](https://github.com/Alpaca233114514/meow-scholar/blob/e9735fdfa3c2e737ec4b04de0055b07f76d1d17344b258a099114e79d37801e8/papers/2026/MS-2026-0004/machine-review.md) |
 <!-- /catalog -->
 
 ### 算术张量几何
 
-[04 · 四方张量的精确提取](papers/2026/MS-2026-0004/README.md) 研究局部线性变换下的提取极限与三份输入的最优值。原稿采用 CC BY 4.0。[12 个目标定理已通过本地 Lean 内核重放](papers/2026/MS-2026-0004/README.md#本地核验记录)，原文与形式化命题的对应关系待人工评审。
+[04 · 四方张量的精确提取](papers/2026/MS-2026-0004/README.md) 研究局部线性变换下的提取极限与三份输入的最优值。原稿采用 CC BY 4.0。[原稿的 12 个目标定理](papers/2026/MS-2026-0004/README.md#本地核验记录)已通过本地 Lean 内核重放。本次[机器评审](papers/2026/MS-2026-0004/machine-review.md)仅覆盖新增的 5 项稀疏矩阵补证，尚无人工评审。
 
 ### 专题 · 博弈决策的张量几何
 

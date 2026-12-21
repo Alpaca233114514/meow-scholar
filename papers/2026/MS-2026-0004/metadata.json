@@ -14,7 +14,9 @@
   "credits": {
     "稀疏矩阵补充形式化": "OpenAI Codex（AI 辅助，未独立评审）"
   },
-  "evidence": {},
+  "evidence": {
+    "machine_review": "https://github.com/Alpaca233114514/meow-scholar/blob/e9735fdfa3c2e737ec4b04de0055b07f76d1d17344b258a099114e79d37801e8/papers/2026/MS-2026-0004/machine-review.md"
+  },
   "claims": [],
   "external_lean": {
     "source": "https://github.com/renellis-dev/orchard/tree/340613f4dd85f9b005ead14629b27b708cb66418/cases/atg/lean",
