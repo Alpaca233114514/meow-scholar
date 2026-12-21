@@ -1,0 +1,17 @@
+{
+  "id": "MS-2026-0004",
+  "title": "四方张量的精确提取",
+  "category": "张量理论与代数复杂度",
+  "authors": [
+    "Orchard contributors"
+  ],
+  "ai": "使用 OpenAI Codex 研读文献、推导、编写复核程序与 Lean 证明、起草并排版。研究方向和投稿由项目方指定。未收到人工逐项核查或独立复现记录。",
+  "version": 1,
+  "status": "preprint",
+  "credits": {
+    "研究稿与图示": "Orchard contributors（使用 OpenAI Codex）",
+    "形式化证明与复核程序": "Orchard contributors（使用同一 AI 助手，项目仓库另附）"
+  },
+  "evidence": {},
+  "claims": []
+}
