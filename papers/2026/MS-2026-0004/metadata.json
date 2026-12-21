@@ -11,7 +11,9 @@
   "ai": "据投稿说明，论文、验证程序和形式证明由同一 AI 助手完成。",
   "version": 1,
   "status": "preprint",
-  "credits": {},
+  "credits": {
+    "稀疏矩阵补充形式化": "OpenAI Codex（AI 辅助，未独立评审）"
+  },
   "evidence": {},
   "claims": [],
   "external_lean": {
