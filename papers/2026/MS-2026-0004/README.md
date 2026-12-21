@@ -21,4 +21,22 @@
 
 **未覆盖**的一般结论包括稀疏矩阵的 log₂ s 提取率、谱比较以及第 7–14 页的其他推导。形式定义是否忠实表达原问题仍需人工评审。作者披露文稿、验证程序与证明由同一 AI 助手完成。
 
+## 本地核验记录
+
+Codex 在 Windows 沙箱中使用 Lean 4.19.0 和 mathlib v4.19.0 的锁定依赖，按导入顺序用 `lean -o` 编译了上游原始源码。17 个模块全部通过。随后在独立检查文件中逐项运行 `#print axioms`，下列 12 个目标的依赖均为 `propext`、`Classical.choice` 和 `Quot.sound`。
+
+| 模块组 | 本次检查的完整名称 |
+|---|---|
+| 三份输入 | `ExactExtraction.question_after_C6`、`ExactExtraction.three_copy_optimum` |
+| 提取率 | `Readable.eto_extraction_rate`、`Readable.unassisted_all`、`Readable.unassisted_limit` |
+| 定义衔接 | `Readable.bridge`、`Readable.signed_three` |
+| 重排 | `Relabelled.original`、`Relabelled.exact_all`、`Relabelled.cheaper` |
+| 轨道 | `EdgeSum.obstruction`、`EdgeSum.sharp` |
+
+`lean --run ReplayProject.lean` 退出码为 0。重放仅预载上游依赖，重新检查了 395 个安全声明，其中包含 289 个定理条目。程序跳过了 604 个不安全或部分定义的代码生成条目。12 个目标均出现在重放结果中。
+
+本次未运行上游的 Python 有限计算复现，也未完成独立人工评审。此记录不授予整篇论文 Lean 认证。
+
+### 复核方式
+
 在隔离环境进入上游 `cases/atg/lean`，依次执行 `lake update`、`lake exe cache get`、`lake build` 和 `lake env lean --run ReplayProject.lean`。另见作者提供的[构建记录](https://github.com/renellis-dev/orchard/blob/340613f4dd85f9b005ead14629b27b708cb66418/cases/atg/checks/lean-check.txt)和[内核重放记录](https://github.com/renellis-dev/orchard/blob/340613f4dd85f9b005ead14629b27b708cb66418/cases/atg/checks/kernel-replay.txt)。
