@@ -22,7 +22,7 @@ jobs:
       - name: Validate papers and catalog
         run: python3 tools/check.py
       - name: Install pinned Lean from the official release
-        if: hashFiles('papers/**/*.lean') != '' || github.event_name == 'workflow_dispatch'
+        if: hashFiles('papers/**/*.lean') != '' || github.event_name != 'push'
         run: |
           set -eo pipefail
           version=$(cat lean-toolchain)
@@ -33,7 +33,7 @@ jobs:
             tar --zstd -x -C "$RUNNER_TEMP/lean" --strip-components=1
           echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
       - name: Check theorem dependencies
-        if: hashFiles('papers/**/*.lean') != '' || github.event_name == 'workflow_dispatch'
+        if: hashFiles('papers/**/*.lean') != '' || github.event_name != 'push'
         run: |
           lean --version
           python3 -B tools/test_check.py

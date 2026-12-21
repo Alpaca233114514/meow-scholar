@@ -52,4 +52,4 @@ theorem addZero (n : Nat) : n + 0 = n := by rfl
 
 在装有对应 Lean 的隔离环境执行 `python tools/check.py --lean`。使用全限定定理名。检查器要求无警告编译，拒绝 sorry、admit、新公理及 native_decide 等标记（含注释），用 `#print` 检查声明种类，逐条用 `#print axioms` 限定依赖为 propext、Classical.choice、Quot.sound 的子集。请列出所有申请认证的结论。
 
-Lean 源码可以执行代码。只在无凭证、可丢弃的环境核验陌生投稿。自动检查无法排除恶意元编程、遗漏命题或弱化假设。评审人要检查源码、导入和定理陈述。手动运行 Journal 工作流可在无证明稿件时测试 Lean 环境。
+Lean 源码可以执行代码。只在无凭证、可丢弃的环境核验陌生投稿。自动检查无法排除恶意元编程、遗漏命题或弱化假设。评审人要检查源码、导入和定理陈述。每个 PR 和手动触发的 Journal 工作流都会运行 Lean 回归测试。合并后若无证明稿件，main 的推送检查仅核验归档和目录。
