@@ -1,0 +1,25 @@
+{
+  "id": "MS-2026-0005",
+  "title": "十顶点桥图的线图极值与张量指数",
+  "category": "图论与张量几何",
+  "authors": [
+    "Orchard contributors"
+  ],
+  "ai": "使用 OpenAI Codex 研读文献、推导、编写复核程序与 Lean 证明、起草并排版。研究方向和投稿由项目方指定。未收到人工逐项核查或独立复现记录。",
+  "version": 1,
+  "status": "preprint",
+  "credits": {
+    "研究稿与图示": "Orchard contributors（使用 OpenAI Codex）",
+    "形式化证明与复核程序": "Orchard contributors（使用同一 AI 助手，项目仓库另附）"
+  },
+  "evidence": {},
+  "claims": [],
+  "license": "CC-BY-4.0",
+  "source": "https://github.com/renellis-dev/orchard/blob/519f1a58eafbcd5af7b57eac7aa121eaa3dc784b/cases/etg/paper.zh-CN.pdf",
+  "external_lean": {
+    "source": "https://github.com/renellis-dev/orchard/tree/519f1a58eafbcd5af7b57eac7aa121eaa3dc784b/cases/etg/lean",
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "mathlib": "v4.19.0",
+    "scope": "README.md"
+  }
+}

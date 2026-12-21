@@ -17,6 +17,7 @@
 | [MS-2026-0002](papers/2026/MS-2026-0002/metadata.json) | [博弈决策的张量网络与最小计算代价](papers/2026/MS-2026-0002/paper.pdf) | 计算与通信 | v1 · 预印本 | — |
 | [MS-2026-0003](papers/2026/MS-2026-0003/metadata.json) | [从博弈规则到近最优决策张量网络](papers/2026/MS-2026-0003/paper.pdf) | 网络构造与近似 | v1 · 预印本 | — |
 | [MS-2026-0004](papers/2026/MS-2026-0004/metadata.json) | [四方张量的精确提取](papers/2026/MS-2026-0004/paper.pdf) | 算术张量几何 | v1 · 预印本 | [🤖 机器评审](https://github.com/Alpaca233114514/meow-scholar/blob/e9735fdfa3c2e737ec4b04de0055b07f76d1d17344b258a099114e79d37801e8/papers/2026/MS-2026-0004/machine-review.md) |
+| [MS-2026-0005](papers/2026/MS-2026-0005/metadata.json) | [十顶点桥图的线图极值与张量指数](papers/2026/MS-2026-0005/paper.pdf) | 图论与张量几何 | v1 · 预印本 | — |
 <!-- /catalog -->
 
 ### 算术张量几何
