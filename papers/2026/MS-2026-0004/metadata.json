@@ -8,11 +8,13 @@
   "submission": "https://github.com/Alpaca233114514/meow-scholar/pull/2",
   "license": "CC-BY-4.0",
   "source": "https://github.com/renellis-dev/orchard/blob/340613f4dd85f9b005ead14629b27b708cb66418/cases/atg/paper.zh-CN.pdf",
-  "ai": "据投稿说明，论文、验证程序和形式证明由同一 AI 助手完成。",
+  "ai": "使用 OpenAI Codex 研读文献、推导、编写复核程序与 Lean 证明、起草并排版。研究方向和投稿由项目方指定。未收到人工逐项核查或独立复现记录。",
   "version": 1,
   "status": "preprint",
   "credits": {
-    "稀疏矩阵补充形式化": "OpenAI Codex（AI 辅助，未独立评审）"
+    "稀疏矩阵补充形式化": "OpenAI Codex（AI 辅助，未独立评审）",
+    "研究稿与图示": "Orchard contributors（使用 OpenAI Codex）",
+    "形式化证明与复核程序": "Orchard contributors（使用同一 AI 助手，项目仓库另附）"
   },
   "evidence": {
     "machine_review": "https://github.com/Alpaca233114514/meow-scholar/blob/e9735fdfa3c2e737ec4b04de0055b07f76d1d17344b258a099114e79d37801e8/papers/2026/MS-2026-0004/machine-review.md"
