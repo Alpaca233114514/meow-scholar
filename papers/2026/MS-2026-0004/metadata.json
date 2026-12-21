@@ -1,0 +1,23 @@
+{
+  "id": "MS-2026-0004",
+  "title": "四方张量的精确提取",
+  "category": "算术张量几何",
+  "authors": [
+    "Orchard contributors"
+  ],
+  "submission": "https://github.com/Alpaca233114514/meow-scholar/pull/2",
+  "license": "CC-BY-4.0",
+  "source": "https://github.com/renellis-dev/orchard/blob/340613f4dd85f9b005ead14629b27b708cb66418/cases/atg/paper.zh-CN.pdf",
+  "ai": "据投稿说明，论文、验证程序和形式证明由同一 AI 助手完成。",
+  "version": 1,
+  "status": "preprint",
+  "credits": {},
+  "evidence": {},
+  "claims": [],
+  "external_lean": {
+    "source": "https://github.com/renellis-dev/orchard/tree/340613f4dd85f9b005ead14629b27b708cb66418/cases/atg/lean",
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "mathlib": "v4.19.0",
+    "scope": "README.md"
+  }
+}
