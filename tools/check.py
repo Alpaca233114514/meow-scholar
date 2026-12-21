@@ -6,7 +6,8 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 LABELS = {"preprint": "预印本", "published": "正式收录", "disputed": "有争议", "retracted": "已撤稿"}
-BADGES = {"review": "同行评审", "reproduction": "独立复现", "lean": "Lean 验证"}
+BADGES = {"machine_review": "🤖 机器评审", "review": "👤 人工评审",
+          "reproduction": "独立复现", "lean": "Lean 验证"}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 LEGACY = {"MS-2026-0001", "MS-2026-0002", "MS-2026-0003"}
 
@@ -72,7 +73,7 @@ def paper(path, run):
     for link in evidence.values():
         require(re.fullmatch(r"https://[^\s()]+", link), "请提供公开证据链接")
     require(status == "preprint" or "decision" in evidence, "缺少编辑决定")
-    require(status != "published" or "review" in evidence, "缺少评审记录")
+    require(status != "published" or "review" in evidence, "正式收录缺少人工评审记录")
     claims = meta["claims"]
     require(isinstance(claims, list) and (claims or "lean" not in evidence), "缺少 Lean 命题")
     names = []
