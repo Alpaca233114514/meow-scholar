@@ -2,6 +2,8 @@
 
 ## 发表一篇预印本
 
+仓库默认采用 [Apache License 2.0](LICENSE)。使用其他许可证时，请在文章所属目录的 README.md 中写明许可名称、链接、适用文件和署名要求，并在 metadata.json 中填写 `license`。正文、代码和数据可分别说明。
+
 1. 从最新 main 建分支。查看同年目录及未合并 PR，取下一个四位流水号。冲突时由编辑协调。编号按首次归档年份固定。
 2. 将 [元数据样例](templates/metadata.json) 复制到新目录，替换编号、标题、分类、作者与 AI 声明。仅提交有权公开的材料。作者可用公开笔名。无 AI 辅助请填“未使用”，否则注明工具、用途和人工核查范围。
 3. 在仓库根目录用 Python 3.10+ 运行 `python tools/check.py --write`，核对 README 变化后运行 `python tools/check.py`。只用标准库。
