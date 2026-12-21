@@ -16,7 +16,7 @@
 
 ## 复核
 
-在隔离环境使用[固定版本的 Orchard 工程](https://github.com/renellis-dev/orchard/tree/340613f4dd85f9b005ead14629b27b708cb66418/cases/atg/lean)和 Lean 4.19.0、mathlib v4.19.0。先构建上游依赖，再将本目录的两个 Lean 文件复制到临时工程的 `cases/atg/lean` 目录。在该目录运行以下命令。该外部工程不参与本站单文件 CI。
+在隔离环境使用[固定版本的 Orchard 工程](https://github.com/renellis-dev/orchard/tree/340613f4dd85f9b005ead14629b27b708cb66418/cases/atg/lean)和 Lean 4.19.0、mathlib v4.19.0。先构建上游依赖，再将本目录的两个 Lean 文件复制到临时工程的 `cases/atg/lean` 目录。在该目录运行以下命令。[专项工作流](../../.github/workflows/sparse.yml) 在补证或工作流变更的 PR 上编译 4 个上游依赖模块和 Sparse，检查 5 项公理输出并重放新增模块。原稿 17 个模块的完整重放另见文章记录。
 
 ```sh
 lake env lean -DwarningAsError=true -o Sparse.olean Sparse.lean

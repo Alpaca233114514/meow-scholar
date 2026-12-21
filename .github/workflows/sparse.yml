@@ -1,0 +1,60 @@
+name: Sparse extraction
+on:
+  pull_request:
+    paths:
+      - 'verification/MS-2026-0004/**'
+      - '.github/workflows/sparse.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        env:
+          GIT_DEFAULT_HASH: sha256
+        with:
+          persist-credentials: false
+      - name: Install Lean 4.19.0
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/lean"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst |
+            tar --zstd -x -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+      - name: Fetch pinned sources and mathlib cache
+        run: |
+          set -euo pipefail
+          lean --version
+          git clone --quiet --depth 1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git "$RUNNER_TEMP/mathlib"
+          cd "$RUNNER_TEMP/mathlib"
+          test "$(git rev-parse HEAD)" = c44e0c8ee63ca166450922a373c7409c5d26b00b
+          rev=340613f4dd85f9b005ead14629b27b708cb66418
+          for mod in Interpolation Parallel Reuse Rate; do
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/renellis-dev/orchard/$rev/cases/atg/lean/$mod.lean" -o "$mod.lean"
+          done
+          cp "$GITHUB_WORKSPACE"/verification/MS-2026-0004/{Sparse,ReplaySparse}.lean .
+          mapfile -t imports < <(awk '/^import Mathlib\./ {print $2}' Interpolation.lean Parallel.lean Reuse.lean Rate.lean Sparse.lean | sort -u)
+          lake exe cache get "${imports[@]}"
+      - name: Compile and check five axiom reports
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/mathlib"
+          export LEAN_PATH="$PWD:$(lake env printenv LEAN_PATH)"
+          for mod in Interpolation Parallel Reuse Rate Sparse; do
+            lean -DwarningAsError=true -o "$mod.olean" "$mod.lean" | tee "$mod.log"
+          done
+          for theorem in powerBound regularRows scoreBound separablePower rankOneExact; do
+            grep -Fx "'SparseExtraction.$theorem' depends on axioms: [propext, Classical.choice, Quot.sound]" Sparse.log
+          done
+      - name: Replay Sparse declarations in the Lean kernel
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/mathlib"
+          export LEAN_PATH="$PWD:$(lake env printenv LEAN_PATH)"
+          lean --run ReplaySparse.lean | tee replay.log
+          grep -Fx 'PASS. Kernel replay with only upstream dependencies preloaded.' replay.log
