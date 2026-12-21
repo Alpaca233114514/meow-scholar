@@ -9,6 +9,8 @@
   "version": 1,
   "status": "preprint",
   "credits": {},
-  "evidence": {},
+  "evidence": {
+    "machine_review": "https://github.com/Alpaca233114514/meow-scholar/blob/71009a2ae711571b9f8e1662d3039eaf0e14dcc9776f80ac8d2311abb024e16f/papers/2026/MS-2026-0002/machine-review.md"
+  },
   "claims": []
 }

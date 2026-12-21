@@ -13,24 +13,24 @@
 <!-- catalog -->
 | 编号与元数据 | 论文 PDF | 分类 | 版本与状态 | 认证记录 |
 |---|---|---|---|---|
-| [MS-2026-0001](papers/2026/MS-2026-0001/metadata.json) | [指数策略空间中的最优响应](papers/2026/MS-2026-0001/paper.pdf) | 算法与复杂度 | v1 · 预印本 | — |
-| [MS-2026-0002](papers/2026/MS-2026-0002/metadata.json) | [博弈决策的张量网络与最小计算代价](papers/2026/MS-2026-0002/paper.pdf) | 计算与通信 | v1 · 预印本 | — |
+| [MS-2026-0001](papers/2026/MS-2026-0001/metadata.json) | [指数策略空间中的最优响应](papers/2026/MS-2026-0001/paper.pdf) | 算法与复杂度 | v1 · 预印本 | [🤖 机器评审](https://github.com/Alpaca233114514/meow-scholar/blob/71009a2ae711571b9f8e1662d3039eaf0e14dcc9776f80ac8d2311abb024e16f/papers/2026/MS-2026-0001/machine-review.md) |
+| [MS-2026-0002](papers/2026/MS-2026-0002/metadata.json) | [博弈决策的张量网络与最小计算代价](papers/2026/MS-2026-0002/paper.pdf) | 计算与通信 | v1 · 预印本 | [🤖 机器评审](https://github.com/Alpaca233114514/meow-scholar/blob/71009a2ae711571b9f8e1662d3039eaf0e14dcc9776f80ac8d2311abb024e16f/papers/2026/MS-2026-0002/machine-review.md) |
 | [MS-2026-0003](papers/2026/MS-2026-0003/metadata.json) | [从博弈规则到近最优决策张量网络](papers/2026/MS-2026-0003/paper.pdf) | 网络构造与近似 | v1 · 预印本 | — |
-| [MS-2026-0004](papers/2026/MS-2026-0004/metadata.json) | [四方张量的精确提取](papers/2026/MS-2026-0004/paper.pdf) | 算术张量几何 | v1 · 预印本 | [🤖 机器评审](https://github.com/Alpaca233114514/meow-scholar/blob/e9735fdfa3c2e737ec4b04de0055b07f76d1d17344b258a099114e79d37801e8/papers/2026/MS-2026-0004/machine-review.md) |
-| [MS-2026-0005](papers/2026/MS-2026-0005/metadata.json) | [十顶点桥图的线图极值与张量指数](papers/2026/MS-2026-0005/paper.pdf) | 图论与张量几何 | v1 · 预印本 | — |
+| [MS-2026-0004](papers/2026/MS-2026-0004/metadata.json) | [四方张量的精确提取](papers/2026/MS-2026-0004/paper.pdf) | 算术张量几何 | v1 · 预印本 | [🤖 机器评审](https://github.com/Alpaca233114514/meow-scholar/blob/71009a2ae711571b9f8e1662d3039eaf0e14dcc9776f80ac8d2311abb024e16f/papers/2026/MS-2026-0004/machine-review-original.md) |
+| [MS-2026-0005](papers/2026/MS-2026-0005/metadata.json) | [十顶点桥图的线图极值与张量指数](papers/2026/MS-2026-0005/paper.pdf) | 图论与张量几何 | v1 · 预印本 | [🤖 机器评审](https://github.com/Alpaca233114514/meow-scholar/blob/71009a2ae711571b9f8e1662d3039eaf0e14dcc9776f80ac8d2311abb024e16f/papers/2026/MS-2026-0005/machine-review.md) |
 <!-- /catalog -->
 
 ### 算术张量几何
 
-[04 · 四方张量的精确提取](papers/2026/MS-2026-0004/README.md) 研究局部线性变换下的提取极限与三份输入的最优值。原稿采用 CC BY 4.0。[原稿的 12 个目标定理](papers/2026/MS-2026-0004/README.md#本地核验记录)已通过本地 Lean 内核重放。本次[机器评审](papers/2026/MS-2026-0004/machine-review.md)仅覆盖新增的 5 项稀疏矩阵补证，尚无人工评审。
+[04 · 四方张量的精确提取](papers/2026/MS-2026-0004/README.md) 由 Orchard contributors 署名，原稿采用 CC BY 4.0。[原稿机器评审](papers/2026/MS-2026-0004/machine-review-original.md)核对了第 1–6 页的渐近提取率和三份簇态的有限最优值。[五项稀疏矩阵补证评审](papers/2026/MS-2026-0004/machine-review.md)单独保留。[原稿的 12 个目标定理](papers/2026/MS-2026-0004/README.md#本地核验记录)已通过本地 Lean 内核重放，尚无人工评审。
 
 ### 专题 · 博弈决策的张量几何
 
-[原投稿 #1](https://github.com/Alpaca233114514/meow-scholar/pull/1) 的三篇研究稿按原文顺序编号。作者署名和 AI 使用情况待补充。
+soyo174 在[原投稿 #1](https://github.com/Alpaca233114514/meow-scholar/pull/1) 中提交了三篇研究稿，按原文顺序编号。作者署名和 AI 使用情况待补充。
 
 1. **01 · 求解**　策略数随规模指数增长时，哪些结构仍能让我们高效求出最优响应？
 2. **02 · 计价**　把计算和通信放在一起计价，所有正确方案中最低代价是多少？
-3. **03 · 构造**　能否直接从博弈规则估计代价，并构造接近最优的决策网络？
+3. **03 · 构造**　能否直接从博弈规则估计代价，并构造接近最优的决策网络？[v1 机器评审指出定理 9 的证明需修订](papers/2026/MS-2026-0003/machine-review.md)。
 
 ## 如何读认证记录
 

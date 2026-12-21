@@ -12,7 +12,9 @@
     "研究稿与图示": "Orchard contributors（使用 OpenAI Codex）",
     "形式化证明与复核程序": "Orchard contributors（使用同一 AI 助手，项目仓库另附）"
   },
-  "evidence": {},
+  "evidence": {
+    "machine_review": "https://github.com/Alpaca233114514/meow-scholar/blob/71009a2ae711571b9f8e1662d3039eaf0e14dcc9776f80ac8d2311abb024e16f/papers/2026/MS-2026-0005/machine-review.md"
+  },
   "claims": [],
   "license": "CC-BY-4.0",
   "source": "https://github.com/renellis-dev/orchard/blob/519f1a58eafbcd5af7b57eac7aa121eaa3dc784b/cases/etg/paper.zh-CN.pdf",

@@ -17,7 +17,7 @@
     "形式化证明与复核程序": "Orchard contributors（使用同一 AI 助手，项目仓库另附）"
   },
   "evidence": {
-    "machine_review": "https://github.com/Alpaca233114514/meow-scholar/blob/e9735fdfa3c2e737ec4b04de0055b07f76d1d17344b258a099114e79d37801e8/papers/2026/MS-2026-0004/machine-review.md"
+    "machine_review": "https://github.com/Alpaca233114514/meow-scholar/blob/71009a2ae711571b9f8e1662d3039eaf0e14dcc9776f80ac8d2311abb024e16f/papers/2026/MS-2026-0004/machine-review-original.md"
   },
   "claims": [],
   "external_lean": {
