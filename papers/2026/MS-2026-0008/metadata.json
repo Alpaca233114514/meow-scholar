@@ -1,0 +1,25 @@
+{
+  "id": "MS-2026-0008",
+  "title": "偶数阶重叠张量的最优渐近秩界",
+  "category": "张量渐近秩与谱几何",
+  "authors": [
+    "Orchard contributors"
+  ],
+  "ai": "OpenAI Codex 参与文献研读、数学推导、证明与形式化、中文撰写、绘图排版及复验。研究与投稿方向由项目方指定。未有人工逐项核查或独立复现记录。",
+  "version": 1,
+  "status": "preprint",
+  "credits": {
+    "研究稿与图示": "Orchard contributors（使用 OpenAI Codex）",
+    "外部形式化与作者自查": "Orchard contributors（同一 AI 助手参与）"
+  },
+  "evidence": {},
+  "claims": [],
+  "license": "CC-BY-4.0",
+  "source": "https://github.com/renellis-dev/orchard/blob/111ccdd0cc49cba3f86a03650331382d26d48b46/cases/atg/2026-12-28/overlap.md",
+  "external_lean": {
+    "source": "https://github.com/renellis-dev/orchard/tree/111ccdd0cc49cba3f86a03650331382d26d48b46/cases/atg/2026-12-28/lean",
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "mathlib": "v4.19.0",
+    "scope": "README.md"
+  }
+}
