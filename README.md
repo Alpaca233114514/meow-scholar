@@ -18,6 +18,7 @@
 | [MS-2026-0003](papers/2026/MS-2026-0003/metadata.json) | [从博弈规则到近最优决策张量网络](papers/2026/MS-2026-0003/paper.pdf) | 网络构造与近似 | v1 · 预印本 | — |
 | [MS-2026-0004](papers/2026/MS-2026-0004/metadata.json) | [四方张量的精确提取](papers/2026/MS-2026-0004/paper.pdf) | 算术张量几何 | v1 · 预印本 | [🤖 机器评审](https://github.com/Alpaca233114514/meow-scholar/blob/71009a2ae711571b9f8e1662d3039eaf0e14dcc9776f80ac8d2311abb024e16f/papers/2026/MS-2026-0004/machine-review-original.md) |
 | [MS-2026-0005](papers/2026/MS-2026-0005/metadata.json) | [十顶点桥图的线图极值与张量指数](papers/2026/MS-2026-0005/paper.pdf) | 图论与张量几何 | v1 · 预印本 | [🤖 机器评审](https://github.com/Alpaca233114514/meow-scholar/blob/71009a2ae711571b9f8e1662d3039eaf0e14dcc9776f80ac8d2311abb024e16f/papers/2026/MS-2026-0005/machine-review.md) |
+| [MS-2026-0006](papers/2026/MS-2026-0006/metadata.json) | [三页书上四点共享价格的统一下界](papers/2026/MS-2026-0006/paper.pdf) | 谱几何与张量 | v1 · 预印本 | — |
 <!-- /catalog -->
 
 ### 算术张量几何
