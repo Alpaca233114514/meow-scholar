@@ -21,6 +21,7 @@
 | [MS-2026-0006](papers/2026/MS-2026-0006/metadata.json) | [三页书上四点共享价格的统一下界](papers/2026/MS-2026-0006/paper.pdf) | 谱几何与张量 | v1 · 预印本 | — |
 | [MS-2026-0007](papers/2026/MS-2026-0007/metadata.json) | [星形目标的双误差转换与精确恢复](papers/2026/MS-2026-0007/paper.pdf) | 算术张量几何 | v1 · 预印本 | — |
 | [MS-2026-0008](papers/2026/MS-2026-0008/metadata.json) | [偶数阶重叠张量的最优渐近秩界](papers/2026/MS-2026-0008/paper.pdf) | 张量渐近秩与谱几何 | v1 · 预印本 | — |
+| [MS-2026-0009](papers/2026/MS-2026-0009/metadata.json) | [Erdős–Gyárfás 问题中的高围子图与圈包装](papers/2026/MS-2026-0009/paper.pdf) | 图论与组合数学 | v1 · 预印本 | — |
 <!-- /catalog -->
 
 ### 算术张量几何

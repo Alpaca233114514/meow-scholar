@@ -1,0 +1,14 @@
+{
+  "id": "MS-2026-0009",
+  "title": "Erdős–Gyárfás 问题中的高围子图与圈包装",
+  "category": "图论与组合数学",
+  "authors": [
+    "bacabyz"
+  ],
+  "ai": "ChatGPT（Dot）参与研究、推导及交叉核对，Codex 整理证明、编写辅助核对代码并排版。作者确认署名与公开范围，未声明逐项人工审定或独立同行复现。",
+  "version": 1,
+  "status": "preprint",
+  "credits": {},
+  "evidence": {},
+  "claims": []
+}
